@@ -1,0 +1,1 @@
+# rh-checkout-bridge
